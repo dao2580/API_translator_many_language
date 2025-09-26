@@ -1,0 +1,6 @@
+<resources>
+    <!-- App theme must extend AppCompat -->
+    <style name="Theme.API_translate" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <!-- tùy chỉnh thêm nếu cần -->
+    </style>
+</resources>
