@@ -1,4 +1,41 @@
 <resources>
     <string name="app_name">API_translate</string>
-    <string name="result_placeholder">Kết quả sẽ hiện ở đây</string>
+
+    <string-array name="lang_names">
+        <item>Vietnamese</item>
+        <item>French</item>
+        <item>German</item>
+        <item>Spanish</item>
+        <item>Japanese</item>
+        <item>Korean</item>
+        <item>Chinese (Simplified)</item>
+        <item>Chinese (Traditional)</item>
+        <item>Russian</item>
+        <item>Thai</item>
+        <item>Indonesian</item>
+        <item>Italian</item>
+        <item>Portuguese</item>
+        <item>Arabic</item>
+        <item>Hindi</item>
+        <item>Turkish</item>
+    </string-array>
+
+    <string-array name="lang_codes">
+        <item>vi</item>
+        <item>fr</item>
+        <item>de</item>
+        <item>es</item>
+        <item>ja</item>
+        <item>ko</item>
+        <item>zh-Hans</item>
+        <item>zh-Hant</item>
+        <item>ru</item>
+        <item>th</item>
+        <item>id</item>
+        <item>it</item>
+        <item>pt</item>
+        <item>ar</item>
+        <item>hi</item>
+        <item>tr</item>
+    </string-array>
 </resources>
